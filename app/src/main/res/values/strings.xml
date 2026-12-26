@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Fidel Cut</string>
+    <string name="brand_subtitle">Ge\'ez Video Studio</string>
+    <string name="import_video">Import Video</string>
+    <string name="add_clip">Add Clip</string>
+    <string name="empty_title">Craft Stories in Fidel</string>
+    <string name="empty_subtitle">Pick one or more video clips to trim, speed-ramp, and burn crisp Amharic &amp; Ge\'ez titles directly into HD MP4.</string>
+    <string name="caption_label">Amharic / Ge\'ez Caption</string>
+    <string name="caption_placeholder">ሰላም ኢትዮጵያ</string>
+    <string name="export_video">Export MP4</string>
+    <string name="cancel_export">Cancel Export</string>
+    <string name="save_to_gallery">Saved to Movies/AmharicVideoEditor</string>
+    <string name="share_video">Share Video</string>
+    <string name="tab_timeline">Timeline</string>
+    <string name="tab_caption">Ge\'ez &amp; FX</string>
+    <string name="tab_export">Export</string>
+    <string name="split_clip">Split</string>
+    <string name="pick_audio">Add Music</string>
+    <string name="export_channel_name">Video Export</string>
+    <string name="export_channel_desc">Shows progress while rendering and saving MP4 videos</string>
+    <string name="cd_play_pause">Play or pause preview</string>
+    <string name="cd_seek_back">Seek backward 5 seconds</string>
+    <string name="cd_seek_forward">Seek forward 5 seconds</string>
+    <string name="cd_toggle_mute">Toggle audio mute</string>
+    <string name="cd_pick_video">Import video clips from gallery</string>
+    <string name="cd_remove_clip">Remove clip from timeline</string>
+    <string name="cd_clear_caption">Clear caption text</string>
+    <string name="cd_hero_backdrop">Studio editing desk backdrop with Ethiopian geometric border</string>
+    <string name="cd_clip_thumbnail">Video clip frame thumbnail</string>
+    <string name="cd_voice_edit">Open Amharic and English voice editing assistant</string>
+    <string name="voice_edit_title">Voice Edit</string>
+    <string name="voice_edit_subtitle">Speak or type in Amharic or English to trim, speed, caption, filter, or export.</string>
+    <string name="voice_apply_actions">Apply Edits</string>
+</resources>
+

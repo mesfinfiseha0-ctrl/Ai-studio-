@@ -1,0 +1,6 @@
+{
+  "name": "Fidel Cut",
+  "description": "Native Android video editor with crisp Amharic & Ge'ez typography overlays, multi-clip timeline editing, Media3 Transformer export, and FFmpeg fallback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
